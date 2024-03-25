@@ -1,5 +1,5 @@
 ##  1. Introduction
-### 1.1 objective
+### 1.1 purpose
 An online blogging system is to ease blog management and to create a convenient and easy-to-use application for bloggers. 
 ### 1.2 definition
 An Online Blogging System is a website which is used for chronological listing of blog posts, A blog has the most recent content shown first followed by the previously updated content. 
