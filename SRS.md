@@ -1,9 +1,6 @@
 ##  1. Introduction
-### 1.1 purpose
-An online blogging system is to ease blog management and to create a convenient and easy-to-use application for bloggers. 
-### 1.2 definition
-An Online Blogging System is a website which is used for chronological listing of blog posts, A blog has the most recent content shown first followed by the previously updated content. 
-## 2.Description
+Creating your own blog website can be quite challenging and paying someone to do it could get very expensive, epically if you're not a very tech savvy person. **Blog this** is the our solution to this problem. **Blog this** is a blog hosting website aimed at people who want to want an easy to use, stylish and highly customizable website to post their blogs on!
+## 2. Actors and roles
 ### 2.1 system viewpoint 
  2.1.1 Blog description: It includes blog content, date and time for blog, author of blog etc.
 
