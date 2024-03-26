@@ -1,10 +1,13 @@
 ##  1. Introduction
 Creating your own blog website can be quite challenging and paying someone to do it could get very expensive, epically if you're not a very tech savvy person. **Blog this** is the our solution to this problem. **Blog this** is a blog hosting website aimed at people who want to want an easy to use, stylish and highly customizable website to post their blogs on!
-## 2. Actors and roles
-### 2.1 system viewpoint 
- 2.1.1 Blog description: It includes blog content, date and time for blog, author of blog etc.
 
- 2.1.2 User details: It includes user name, password, email-id, blogs etc.
+A blog in this context means: A web page that has one or more blog post; which consist of a body of texts. That's owned and added to by a user.
+## 2. Actors and roles
+The website has two types of actors:
+#### Visitor: individuals who visit the website to view a user's blog. 
+#### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
+#### Administrator: A special type of user that's able to log in into the website. They can delete blog posts and comments.
+## 3. Use Cases
 ### 2.2 system functions
 * registration module 
 * login module 
