@@ -27,7 +27,7 @@ The website has two types of actors:
    6.1 The website shall redirect the User to a confirmation page.
    6.2 If The user confirms the deletion, The website shall redirect the user to the blogs page and delete the blog.
    6.3 If the User rejects the deletion, the website shall redirect the user to the original blog.
-### Quality attributes
+### 4. Quality attributes
 1. The website shall be responsive, as in able to adapt the website elements to different types devices.
 
 2. The website shall be secure, as in all user data shall be encrypted. 
@@ -36,5 +36,9 @@ The website has two types of actors:
 
 4. The website shall be usable and easy to learn and use.
 
-### 2.3 user constraints
+### 5. user constraints
 The user shall use any kind of browsers and also needs internet.
+
+### 6. Assumptions
+1. The user is familiar with basic web operations such as signing up, logging in, posting blogs, etc.
+2.  
