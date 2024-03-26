@@ -8,32 +8,33 @@ The website has two types of actors:
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
 #### Administrator: A special type of user that's able to log in into the website. They can delete blog posts and comments.
 ## 3. Use Cases
-### 2.2 system functions
-* registration module 
-* login module 
-* show blogs list
-* create / update / delete blogs
-* Markdown syntax for blog content
+<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/useCase.png">
+
+## 3. Functional Requirements 
+1. The user shall be able to register their account by filling the registration form that include user name, email-id and password.
+ 
+2. The user shall be able to log in by filling the login form that include user name and password.
+
+3. The user shall be able to see their blog posts by clicking the "My blogs" button on the home page.
+
+4. The user shall be able to create a blog post by clicking on the "Create new post" button on the blog page and fill the form that include title, description, and content.
+ 
+5. The user shall be able to view a blog by clicking on a blog from the my blogs list.
+
+6. The user shall be able to edit their blogs by clicking on the "Update blog" button on the blog's page and fill the form that include title, description, and content.
+
+6. The user shall be able to delete the blog by clicking on the "Delete blog" button on the blog's page.
+   6.1 The website shall redirect the User to a confirmation page.
+   6.2 If The user confirms the deletion, The website shall redirect the user to the blogs page and delete the blog.
+   6.3 If the User rejects the deletion, the website shall redirect the user to the original blog.
+### Quality attributes
+1. The website shall be responsive, as in able to adapt the website elements to different types devices.
+
+2. The website shall be secure, as in all user data shall be encrypted. 
+
+3. The website shall be available at all times.
+
+4. The website shall be usable and easy to learn and use.
+
 ### 2.3 user constraints
 The user shall use any kind of browsers and also needs internet.
-## 3. System Functionality 
-### 3.1 functional requirement
-3.1.1 registration: The user shall fill the registration form that include user name, email-id and password.
- 
-3.1.2 login: The user shall fill the login form that include user name and password.
-
-3.1.3 show blog list: the user shall click the "Show blogs list" button on the home page.
-
-3.1.4 create blog: The user shall click the "Create blog" button on the home page and fill the form that include title, description, content etc.
- 
-3.1.5 update blog: The user shall click the "Update blog" button on the blog's page and fill the form that include title, description, content etc.
-
-3.1.6 delete blog: The user shall click the "Delete blog" button on the blog's page and the user shall confirm the deletion of the blog.
-### 3.2 nonfunctional requirement
-3.2.1 performance: Performance should not be an issue because of all the data queries involves small pieces of data.
-
-3.2.2 security: System should provide secure login/registration system. And don’t allow unauthorized user to access the application.
-
-3.2.3 availability: The website should be stable and available at any time.
-
-3.2.4 usability: The blogging system should satisfy a maximum number of customer’s needs.
