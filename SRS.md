@@ -36,9 +36,6 @@ The website has two types of actors:
 
 4. The website shall be usable and easy to learn and use.
 
-### 5. user constraints
-The user shall use any kind of browsers and also needs internet.
-
-### 6. Assumptions
+### 5. Assumptions
 1. The user is familiar with basic web operations such as signing up, logging in, posting blogs, etc.
 2. The user has access to stable internet connection and a device that's able to run a modern web browser, such as chrome, fire fox, edge etc.
