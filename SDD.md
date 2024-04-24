@@ -10,8 +10,8 @@ This software design document describes the architecture and design of the syste
 ***
 
 ### 1.2 Scope 
-1. Purpose: Establish a platform for sharing valuable content and to Implement a commenting system to encourage user interaction and feedback.
-2. Scope: Building a loyal audience base through engagement and consistency and to share valuable information, experiences, and expertise.
+1. Goal: Establish a platform for sharing valuable content and to Implement a commenting system to encourage user interaction and feedback.
+2. Benefit: Building a loyal audience base through engagement and consistency and to share valuable information, experiences, and expertise.
 
 ***
 
