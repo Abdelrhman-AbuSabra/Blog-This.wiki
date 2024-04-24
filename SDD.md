@@ -27,14 +27,35 @@ The system will consist a User class that represents 3 types of users(Visitor, U
 
 ***
 
-## 3 Design Patterns and Principles
+### 3 Design Patterns and Principles
 
-## Data Design:
+## TBD
+
+***
 
 
+### 4 Data Design
+
+![Schema](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Schema.png)
 
 
+***
 
+### 5 User Interface design
+
+## TBD
+
+***
+### 6 Dependencies
+
+## External Libraries: 
+* Django web Framework
+* Djoser User framework
+* SQL Server framework
+## Services:
+* Authentication API
+* Social Media API
+* Image and Multimedia API
 
 
 
