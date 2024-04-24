@@ -59,3 +59,5 @@ The system will consist a User class that represents 3 types of users(Visitor, U
 
 
 
+component,class, sequence diagram ch5-2
+Erd way more 
