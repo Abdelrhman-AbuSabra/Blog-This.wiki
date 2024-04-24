@@ -15,18 +15,24 @@ This software design document describes the architecture and design of the syste
 
 ***
 
-## 2 SYSTEM OVERVIEW 
-Description: A blog website is a platform where individuals or organizations can create and publish content in the form of articles, posts, or multimedia, typically displayed in reverse chronological order. Blogs often focus on a particular or niche subject and provide valuable information, insights, opinions, or entertainment to their audience.
+## 2 SYSTEM Architecture 
 
+### Architecture Overview:
 
-Functionality: Being user-friendly and a visually appealing, easy-to-navigate website layout while ensuring the website is responsive, accessible across various devices and allowing easy creation, editing, and publishing of blog posts.
+The system will consist a User class that represents 3 types of users(Visitor, User, Admin) and a blog class that will belong to one User, The blog will contain one or more blog posts, each represented by the blog post class object.
+
+### Components and interactions:
+
+![Screenshot (19)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/968dca36-ad00-4b2b-8b05-d53121ca0fd9)
 
 ***
 
-## 3 SYSTEM ARCHITECTURE 
-### 3.1 Architectural Design 
+## 3 Design Patterns and Principles
 
-![Screenshot (19)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/968dca36-ad00-4b2b-8b05-d53121ca0fd9)
+## Data Design:
+
+
+
 
 
 
