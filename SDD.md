@@ -61,3 +61,7 @@ The system will consist a User class that represents 3 types of users(Visitor, U
 
 component,class, sequence diagram ch5-2
 Erd way more 
+
+erd catergory table, Comments table many to many
+
+component MVC inside each block blocks(inside model SQL configure)
