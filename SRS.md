@@ -6,7 +6,7 @@ A blog in this context means: A web page that has one or more blog post; which c
 The website has two types of actors:
 #### Visitor: individuals who visit the website to view a user's blog. 
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
-#### Administrator: A special type of user that's able to log in into the website. They can delete blog posts and comments.
+
 ## 3. Use Cases
 <img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/useCase.png">
 
