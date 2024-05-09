@@ -8,7 +8,7 @@ The website has two types of actors:
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
 
 ## 3. Use Cases
-<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/useCase.png">
+<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Screenshot%202024-05-09%20214355.png">
 
 ## 3. Functional Requirements 
 1. The user shall be able to register their account by filling the registration form that include user name, email-id and password.
