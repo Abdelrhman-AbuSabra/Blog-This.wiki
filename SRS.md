@@ -4,7 +4,7 @@ Creating your own blog website can be quite challenging and paying someone to do
 A blog in this context means: A web page that has one or more blog post; which consist of a body of texts. That's owned and added to by a user.
 ## 2. Actors and roles
 The website has two types of actors:
-#### Visitor: individuals who visit the website to view a user's blog. 
+#### Unregistered user: individuals who visit the website, but are not signed in. 
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
 
 ## 3. Use Cases
