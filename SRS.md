@@ -10,7 +10,11 @@ The website has two types of actors:
 ## 3. Use Cases
 <img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Screenshot%202024-05-09%20214355.png">
 
-## 3. Functional Requirements 
+
+***
+## 4. context diagram
+
+## 5. Functional Requirements 
 1. The user shall be able to register their account by filling the registration form that include user name, email-id and password.
  
 2. The user shall be able to log in by filling the login form that include user name and password.
@@ -27,7 +31,7 @@ The website has two types of actors:
    6.1 The website shall redirect the User to a confirmation page.
    6.2 If The user confirms the deletion, The website shall redirect the user to the blogs page and delete the blog.
    6.3 If the User rejects the deletion, the website shall redirect the user to the original blog.
-### 4. Quality attributes
+### 6. Quality attributes
 1. The website shall be responsive, as in able to adapt the website elements to different types devices.
 
 2. The website shall be secure, as in all user data shall be encrypted. 
@@ -36,7 +40,7 @@ The website has two types of actors:
 
 4. The website shall be usable and easy to learn and use.
 
-### 5. Assumptions
+### 7. Assumptions
 1. The user is familiar with basic web operations such as signing up, logging in, posting blogs, etc.
 2. The user has access to stable internet connection and a device that's able to run a modern web browser, such as chrome, fire fox, edge etc.
 
