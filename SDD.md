@@ -23,7 +23,7 @@ The system will consist a User class that represents 3 types of users(Visitor, U
 
 ### Components and interactions:
 
-![Screenshot (19)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/968dca36-ad00-4b2b-8b05-d53121ca0fd9)
+
 
 ***
 
