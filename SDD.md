@@ -25,7 +25,13 @@ The system will consist a User class that represents 2 types of users(Registered
 
 ![Component diagram](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Screenshot%202024-05-09%20220259.png)
 
+
+### Class Diagram:
+ 
+![Screenshot (24)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/8cf0eeff-ed2b-4d2a-9aae-44d3bed5baa1)
+
 ***
+
 
 ### 3 Design Patterns and Principles
 
