@@ -36,7 +36,7 @@ The system will consist a User class that represents 2 types of users(Registered
 
 ### 4 Data Design
 
-![Schema](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Schema.png)
+![Schema](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/ERD2.png)
 
 
 ***
