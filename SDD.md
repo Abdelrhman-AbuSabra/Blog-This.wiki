@@ -15,15 +15,15 @@ This document is designed for the development team, so that they can easily unde
 
 ***
 
-## 2 SYSTEM Architecture 
+## 2 System Architecture 
 
 ### Architecture Overview:
 
-The system will consist a User class that represents 3 types of users(Visitor, User, Admin) and a blog class that will belong to one User, The blog will contain one or more blog posts, each represented by the blog post class object.
+The system will consist a User class that represents 2 types of users(Registered User, Un-registered User) and a blog class that will belong to one User, The blog will contain one or more blog posts, each represented by the blog post class object.
 
-### Components and interactions:
+### Component Diagram:
 
-
+![Component diagram](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Screenshot%202024-05-09%20220259.png)
 
 ***
 
