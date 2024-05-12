@@ -19,7 +19,7 @@ This document is designed for the development team, so that they can easily unde
 
 ### Architecture Overview:
 
-The system will consist a User class that represents 2 types of users(Registered User, Un-registered User) and a blog class that will belong to one User, The blog will contain one or more blog posts, each represented by the blog post class object.
+The system will be represented by the MVC architectural pattern, With model holding the data representation and database connection, The view holding the Templates that will be returned to the user, and controller holding the web routings. 
 
 ### Component Diagram:
 
