@@ -101,11 +101,3 @@ The system will be represented by the MVC architectural pattern, With model hold
 * Social Media API
 * Image and Multimedia API
 
-
-
-component,class, sequence diagram ch5-2
-Erd way more 
-
-erd catergory table, Comments table many to many
-
-component MVC inside each block blocks(inside model SQL configure)
