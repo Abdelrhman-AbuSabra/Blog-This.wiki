@@ -9,19 +9,161 @@ The website has two types of actors:
 
 ## 3. Use Cases
 ### Use Case diagram:
-<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Screenshot%202024-05-09%20214355.png">
+<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Use%20case%203.png">
+
+***
 
 ### Use case specifications:
 
-#### 1.View blogs
+### 1.View blogs
 description: The user views all blogs, and clicks on blogs to view that blog's blog posts.
 
 Actors: User
 
 Flow: 
-1. User enters website URL through web browser
-2. The system returns a webpage containing all blogs
-3. By clicking on a blog, The user can return to the home page
+1. User enters website URL through web browser.
+2. The system returns a the "Home" page, which contains all blogs.
+3. By clicking on a blog, The user can views that blog's blog posts.
+
+Pre-requisites: 
+
+None
+
+Post-requisites:
+
+None
+
+***
+
+### 2.Sign Up
+description: The user registers an account to the system.
+
+Actors: User
+
+Flow: 
+1. User enters website URL through web browser.
+2. The system returns the "Home" page.
+3. The User clicks the "Log In" button on the top right.
+4. The user clicks on "Create new account".
+5. The System displays the registration page, Then the user enters their information.
+6. The system signs the user up, and automatically logs them in.
+7. The system takes the user to their profile page.
+
+Pre-requisites: 
+
+None
+
+Post-requisites:
+
+User is registered into the database, and are taken to their profile page.
+
+***
+
+### 3.Log in
+description: The user logs in into the system.
+
+Actors: User
+
+Flow: 
+1. User enters website URL through web browser.
+2. The system returns the "Home" page.
+3. The User clicks the "Log In" button on the top right.
+4. The user enter their information, then press "Log in".
+5. The System displays the user's profile page.
+
+Pre-requisites: 
+
+User must have an account, which obtained by signing up to the website
+
+Post-requisites:
+
+User is logged in, and are taken to their profile page.
+
+***
+
+### 4.Create blog post
+description: The user create a blog post, which is displayed on their profile.
+
+Actors: User
+
+Flow: 
+1. The user clicks "Create new post" on their profile page.
+2. The system takes the user to the "blog post creation page".
+3. The User adds the post content, then clicks "Publish post" when done.
+4. The System takes the user to the "blog post page".
+
+Pre-requisites: 
+
+User must have an account, and log in into the website
+
+Post-requisites:
+
+Blog post is posted on user's profile, and can be viewed by other users.
+
+***
+
+### 5.Delete blog post
+description: The user deletes a blog post, which removes it from their profile.
+
+Actors: User
+
+Flow: 
+1. The user clicks on the post from their profile page.
+2. The system takes the user to the post page.
+3. The User clicks on the "delete post" button, which is only available to the post's user.
+4. The System deletes the post, then takes the user to their profile page.
+
+Pre-requisites: 
+
+User must have an account, and log in into the website, and have one or more posts previously created.
+
+Post-requisites:
+
+Blog post is deleted from user's profile, and can no longer be viewed by other users.
+
+***
+
+### 6.edit blog post
+description: The user edits a blog post, which updates a post from the user's profile.
+
+Actors: User
+
+Flow: 
+1. The user clicks on the post from their profile page.
+2. The system takes the user to the post page.
+3. The User clicks on the "edit post" button, which is only available to the post's user.
+4. The System takes the user to the "Create post" page, but with the post content already filled.
+5. The users edits the content, then clicks on "Post blog" button.
+6. The system takes the user to the "blog post" page, which has been updated.
+
+Pre-requisites: 
+
+User must have an account, and log in into the website, and have one or more posts previously created.
+
+Post-requisites:
+
+Blog post content is updated.
+
+***
+
+### 7.Comment on blog post
+description: The user posts a comment on a blog post, which is viewable by all system users.
+
+Actors: User
+
+Flow: 
+1. The user clicks on any post, which could be from other users or their own.
+2. The system takes the user to the post page.
+3. The User enters the text into the "Comment box", then clicks on the "Post comment" button.
+4. The system posts the comment, and refreshes the page.
+
+Pre-requisites: 
+
+User must have an account, and log in into the website.
+
+Post-requisites:
+
+comment is posted and displayed under the post, which can be seen by all system users. 
 ***
 ## 4. context diagram
 
