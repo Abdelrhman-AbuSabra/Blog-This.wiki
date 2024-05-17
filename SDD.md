@@ -56,7 +56,20 @@ The system will be represented by the MVC architectural pattern, With model hold
 * View means the presentation of the model in a particular format.
 * Controller responds to the user input and performs interactions on the data model objects.
 
-![MVC3](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/aad51c53-6dad-4517-bc54-df8934ae5a56)
+![MVC3_3_31](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/999eead3-73b4-4362-bcc0-bd9cf2fa95c9)
+
+
+**Design Principles**: 1. The **SOLID** principles establish practices for developing software with considerations for maintaining and extending it as the project grows. Adopting these practices can also help avoid refactor code and develop Agile or Adaptive software.
+
+* **S** - Single-responsibility Principle : A class should have one and only one reason to change, meaning that a class should have only one job.
+* **O** - Objects or entities should be open for extension but closed for modification.
+* **L** - Every subclass or derived class should be substitutable for their base or parent class.
+* **I** - A client should never be forced to implement an interface that it doesn’t use, or clients shouldn’t be forced to depend on methods they do not use.
+* **D** - Entities must depend on abstractions, not on concretions.
+
+2. The **DRY** principle is a best practice in software development that recommends software engineers to do something once, and only once, very discrete chunk of knowledge should have one, unambiguous, authoritative representation within a system.  
+
+
 
 
 
