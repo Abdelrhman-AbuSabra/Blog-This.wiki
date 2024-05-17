@@ -55,7 +55,13 @@ The system will be represented by the MVC architectural pattern, With model hold
 * Model is responsible for managing the data of the application. It receives user input from the controller.
 * View means the presentation of the model in a particular format.
 * Controller responds to the user input and performs interactions on the data model objects.
+
+![model-view-controller](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/caf99b39-dce7-4a1b-a891-42bb48295766)
+
+
 ***
+
+
 
 
 ### 4 Data Design
