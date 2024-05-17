@@ -56,7 +56,8 @@ The system will be represented by the MVC architectural pattern, With model hold
 * View means the presentation of the model in a particular format.
 * Controller responds to the user input and performs interactions on the data model objects.
 
-![model-view-controller](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/caf99b39-dce7-4a1b-a891-42bb48295766)
+![MVC3](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/aad51c53-6dad-4517-bc54-df8934ae5a56)
+
 
 
 ***
