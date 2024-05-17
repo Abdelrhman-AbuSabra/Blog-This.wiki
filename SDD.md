@@ -51,9 +51,10 @@ The system will be represented by the MVC architectural pattern, With model hold
 
 
 ### 3 Design Patterns and Principles
-
-## TBD
-
+**Design Pattern**: MVC (Model-View-Controller) is an architectural design pattern that encourages improved application organization through a separation of concerns, it divides an interactive application into three components Model, View and Controller:
+* Model is responsible for managing the data of the application. It receives user input from the controller.
+* View means the presentation of the model in a particular format.
+* Controller responds to the user input and performs interactions on the data model objects.
 ***
 
 
