@@ -199,5 +199,3 @@ comment is posted and displayed under the post, which can be seen by all system 
 ## 7. Assumptions
 1. The user is familiar with basic web operations such as signing up, logging in, posting blogs, etc.
 2. The user has access to stable internet connection and a device that's able to run a modern web browser, such as chrome, fire fox, edge etc.
-
-context , use case depcreption
