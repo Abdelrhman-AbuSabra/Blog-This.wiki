@@ -165,7 +165,7 @@ Post-requisites:
 
 comment is posted and displayed under the post, which can be seen by all system users. 
 ***
-## 4. context diagram
+## 4. System Context
 
 ![Screenshot (20)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/6f179eca-4154-42d6-8f6a-46c0e368b41e)
 
