@@ -8,9 +8,20 @@ The website has two types of actors:
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
 
 ## 3. Use Cases
+### Use Case diagram:
 <img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Screenshot%202024-05-09%20214355.png">
 
+### Use case specifications:
 
+#### 1.View blogs
+description: The user views all blogs, and clicks on blogs to view that blog's blog posts.
+
+Actors: User
+
+Flow: 
+1. User enters website URL through web browser
+2. The system returns a webpage containing all blogs
+3. By clicking on a blog, The user can return to the home page
 ***
 ## 4. context diagram
 
