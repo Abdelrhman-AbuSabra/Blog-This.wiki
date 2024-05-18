@@ -87,7 +87,35 @@ The system will be represented by the MVC architectural pattern, With model hold
 
 ### 5 User Interface design
 
-## TBD
+## WireFrame
+
+## Home Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Home%20Page%20(Not%20logged%20IN).png" width="960" height="540" >
+
+***
+
+## Login Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Log%20in.png" width="960" height="540" >
+
+***
+
+## SignUp Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Sign%20Up.png" width="960" height="540" >
+
+***
+
+## Profile Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Profile%20page.png" width="960" height="540" >
+
+***
+
+## Post Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Post%20Page.png" width="960" height="540" >
+
+***
+
+## Post Creation Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Post%20creation%20page.png" width="960" height="540" >
 
 ***
 ### 6 Dependencies
