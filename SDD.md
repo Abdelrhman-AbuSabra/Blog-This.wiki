@@ -118,6 +118,47 @@ The system will be represented by the MVC architectural pattern, With model hold
 <img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Post%20creation%20page.png" width="960" height="540" >
 
 ***
+
+## UI Prototype
+
+## Home Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Home%20page%401x.png" width="960" height="540" >
+
+***
+## Log In Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Log%20in%401x.png" width="960" height="540" >
+
+***
+
+## Sign Up Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Sign%20Up%401x.png" width="960" height="540" >
+
+***
+
+## Profile Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Profile%20page%202%401x.png" width="960" height="540" >
+
+***
+
+## Blog Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Blog%20creation%20page%401x.png" width="960" height="540" >
+
+***
+
+## Post Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20page%401x.png" width="960" height="540" >
+
+***
+
+## Blog Creation Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Blog%20creation%20page%401x.png" width="960" height="540" >
+
+***
+
+## Post Creation Page:
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20creation%20page%20%401x.png" width="960" height="540" >
+
+***
 ### 6 Dependencies
 
 ## External Libraries: 
