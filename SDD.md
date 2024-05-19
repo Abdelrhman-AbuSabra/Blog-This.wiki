@@ -141,7 +141,7 @@ The system will be represented by the MVC architectural pattern, With model hold
 ***
 
 ## Blog Page:
-<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Blog%20creation%20page%401x.png" width="960" height="540" >
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Blog%20Page%401x.png" width="960" height="540" >
 
 ***
 
