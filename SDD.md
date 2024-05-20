@@ -110,7 +110,7 @@ The system will be represented by the MVC architectural pattern, With model hold
 ***
 
 ## Post Page:
-<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20page%401x%20(1).png" width="960" height="540" >
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Wire%20Frame/Post%20Page.png" width="960" height="540" >
 
 ***
 
@@ -146,7 +146,7 @@ The system will be represented by the MVC architectural pattern, With model hold
 ***
 
 ## Post Page:
-<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20page%401x.png" width="960" height="540" >
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20page%401x%20(1).png" width="960" height="540" >
 
 ***
 
