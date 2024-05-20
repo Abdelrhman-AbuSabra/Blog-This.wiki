@@ -7,7 +7,13 @@ The website has two types of actors:
 #### Unregistered user: individuals who visit the website, but are not signed in. 
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
 
-## 3. Use Cases
+
+
+## 3. System Context
+
+
+
+## 4. Use Cases
 ### Use Case diagram:
 <img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Use%20case%204.png">
 
@@ -409,10 +415,6 @@ The website has two types of actors:
 </table>
 
 ***
-
-## 4. System Context
-
-![Screenshot (20)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/6f179eca-4154-42d6-8f6a-46c0e368b41e)
 
 
 ## 5. Functional Requirements 
