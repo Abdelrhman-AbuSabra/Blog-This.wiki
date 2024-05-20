@@ -11,10 +11,17 @@ URL:
 Step 2 : Open the website and you’ll be at the home page where you’ll find the blogs, the search bar and other features.
 
 
+![Screenshot 2024-05-20 204111](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/2702c6f6-9ccc-4209-bafa-49ded48b265f)
 
+Step 3 : Click on the available in order to view them and their posts. 
 
+![Screenshot 2024-05-20 204549](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/0d39106e-5120-4db4-9108-2a6bcfe95d24)
+
+Step 4 : After clicking the wanted blog, you'll see the blog's posts.
 
 ***
+
+
 
 
 ### How to login in Blog-this website:
