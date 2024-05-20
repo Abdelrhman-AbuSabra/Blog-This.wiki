@@ -31,11 +31,11 @@ URL:
 
 ![Screenshot 2024-05-20 202436](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/8cee5035-5764-4d0e-8f80-8abd140fbcec)
 
-Step 2 : Open the website and you’ll be at the home page where you’ll find the top row with buttons such as Home, Profile and Login.
+Step 2 : Open the website and you’ll be at the home page where you’ll find the top bar with buttons such as Home, Profile and Login.
 
 ![Screenshot 2024-05-20 202507](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/a28a66c3-a9f5-4d21-b65a-18f45ffe3bd7)
 
-Step 3 : Press the Login button at the top right of the screen at the top row.
+Step 3 : Press the Login button at the top right of the screen at the top bar.
  
 ![Screenshot 2024-05-20 205552](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/cc0d9088-fe23-4b6f-9529-8b9378c4bed4)
 
@@ -60,14 +60,6 @@ Step 8 : You’ll be send to the profile page after you have successfully signin
 
 ***
 
-
-
-
-
-
-
-
-
 ### How to login in Blog-this website:
 
 Step 1 : Enter the website using the website’s URL through your
@@ -79,11 +71,11 @@ www.blog-this.com
 
 ![Screenshot 2024-05-20 202436](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/8cee5035-5764-4d0e-8f80-8abd140fbcec)
 
-Step 2 : Open the website and you’ll be at the home page where you’ll find the top row with buttons such as Home, Profile and Login.
+Step 2 : Open the website and you’ll be at the home page where you’ll find the top bar with buttons such as Home, Profile and Login.
 
 ![Screenshot 2024-05-20 202507](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/a28a66c3-a9f5-4d21-b65a-18f45ffe3bd7)
 
-Step 3 : Press the Login button at the top right of the screen at the top row.
+Step 3 : Press the Login button at the top right of the screen at the top bar.
 
 ![Screenshot 2024-05-20 202531](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/0c604ab7-978a-4147-b7a8-6763a29cdb32)
 
@@ -98,5 +90,34 @@ Step 5 : After you filled in the fields, press the Login button to finish loggin
 
 Step 6 : You’ll be send to the profile page after you have successfully logged in.
 
+***
+### How to create a blog in Blog-this website:
 
+![Screenshot 2024-05-20 212043](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/26507445-9fa8-406f-a3bf-2509a45bc629)
+
+Step 1 : At the home page press on the profile button That's on the top bar.
+
+![Screenshot 2024-05-20 201952](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/c20efdbd-4a9d-4e83-a159-22c61f63db03)
+
+Step 2 : You'll be send to the profile page where you can see your blogs.
+
+![Screenshot 2024-05-20 212521](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/c6f0acc5-5da6-4a20-8661-d9afa8295eb0)
+
+Step 3 : Press on Create New Blog button to create your blog.
+
+![Blog creation page@1x (1)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/89b33e22-0b8b-40c6-b8ba-4daa252d32aa)
+
+Step 4 : You'll be send  to the blog creation page in order to create your blog.
+
+![Screenshot 2024-05-20 213029](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/90c1c00c-aef8-4d49-b4d8-a7c734885702)
+
+Step 5 : Now that you’re at the blog creation page fill in the required information and optional information (not required) in each field.
+
+![Screenshot 2024-05-20 213515](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/802a4920-6cf8-4609-9d97-92bfdbea7d69)
+
+Step 6 : After you filled in the fields, press the Create blog button to finish logging in.
+
+![Screenshot 2024-05-20 213706](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/48007742-d501-497a-9ce5-62fbd86e5c56)
+
+Step 7 :  You’ll be send to the profile page after you have successfully created your blog.
 
