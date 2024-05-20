@@ -8,9 +8,11 @@ The website has two types of actors:
 #### User: A User is an individual who creates an account, and signs in to the website. they can create their own blog and edit, as well as view other people's blogs and comment on their posts.
 
 
+![Screenshot 2024-05-20 182445](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/caf55ea2-3858-4075-a2fd-7f8e87f2d902)
 
 ## 3. System Context
 
+![Screenshot 2024-05-20 182445](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/caf55ea2-3858-4075-a2fd-7f8e87f2d902)
 
 
 ## 4. Use Cases
