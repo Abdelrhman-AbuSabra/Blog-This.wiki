@@ -419,23 +419,24 @@ The website has two types of actors:
 
 
 ## 5. Functional Requirements 
-1. The user shall be able to register their account by filling the registration form that include user name, email-id and password.
+1. The user shall be able to register their account by filling the registration form that include user name, email and password.
  
 2. The user shall be able to log in by filling the login form that include user name and password.
 
-3. The user shall be able to see their blog posts by clicking the "My blogs" button on the home page.
+3. The user shall be able to see their blogs posts by clicking the "Profile" button on the header bar.
 
-4. The user shall be able to create a blog post by clicking on the "Create new post" button on the blog page and fill the form that include title, description, and content.
+4. The user shall be able to create a blog By clicking "Create new blog" on the profile page, Then filling the form that includes title, description and cover Photo
+
+4. The user shall be able to create a blog post by clicking on the "Create new post" button on the blog page and fill the form that include title, description, content and Cover Photo.
  
-5. The user shall be able to view a blog by clicking on a blog from the my blogs list.
+5. The user shall be able to view a blog by clicking on a blog from either the "Home" Page, or a User's "Profile" Page.
 
-6. The user shall be able to edit their blogs by clicking on the "Update blog" button on the blog's page and fill the form that include title, description, and content.
+6. The user shall be able to edit their blog posts by clicking on the "Update Post" button on the blog Post's page and fill the form that include title, description, content and Cover Photo.
 
 6. The user shall be able to delete the blog by clicking on the "Delete blog" button on the blog's page.
-   6.1 The website shall redirect the User to a confirmation page.
-   6.2 If The user confirms the deletion, The website shall redirect the user to the blogs page and delete the blog.
-   6.3 If the User rejects the deletion, the website shall redirect the user to the original blog.
+
 ## 6. Quality attributes
+
 1. The website shall be responsive, as in able to adapt the website elements to different types devices.
 
 2. The website shall be secure, as in all user data shall be encrypted. 
