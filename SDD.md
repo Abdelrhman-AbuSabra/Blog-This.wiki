@@ -45,6 +45,13 @@ The system will be represented by the MVC architectural pattern, With model hold
 ## Delete Blog:
 ![Screenshot 2024-05-17 202440](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/14d334e4-73ff-432a-b6b5-7bc5d9835a9f)
 
+## Create Blog Post:
+![Screenshot 2024-05-20 183610](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/4ee580b3-0d32-49eb-934b-9aee111480c5)
+
+## Delete Blog Post:
+
+![Screenshot 2024-05-20 184641](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/8b6896e2-b277-488a-acb1-75617c205cbc)
+
 ## Edit Blog Post:
 ![Screenshot 2024-05-17 202609](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/1b7283a0-7996-4393-a78a-d289a7c09726)
 
