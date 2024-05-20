@@ -1,3 +1,22 @@
+### How to view the website blogs:
+
+Step 1 : Enter the website using the website’s URL through your 
+web browser.
+
+URL:
+[www.blog-this.com](http://www.blog-this.com/)
+
+![Picture7](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/654a05fc-6756-4bb1-a89b-e5d606283851)
+
+Step 2 : Open the website and you’ll be at the home page where you’ll find the blogs, the search bar and other features.
+
+
+
+
+
+***
+
+
 ### How to login in Blog-this website:
 
 Step 1 : Enter the website using the website’s URL through your
