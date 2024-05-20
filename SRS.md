@@ -16,155 +16,400 @@ The website has two types of actors:
 ### Use case specifications:
 
 ### 1.View blogs
-description: The user views all blogs, and clicks on blogs to view that blog's blog posts.
-
-Actors: User
-
-Flow: 
-1. User enters website URL through web browser.
-2. The system returns the "Home" page, which contains all blogs.
-3. By clicking on a blog, The user can view that blog's blog posts.
-
-Pre-requisites: 
-
-None
-
-Post-requisites:
-
-None
+<table>
+  <tr>
+    <td>#1</td>
+    <td>View blogs</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user views all blogs, and clicks on blogs to view that blog's blog posts.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>User enters website URL through web browser.</li>
+        <li>The system returns the "Home" page.</li>
+        <li>
+          By clicking on a blog, The user can view that blog's blog posts.
+        </li>
+        </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        None
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        None
+    </td>
+  </tr>
+</table>
 
 ***
 
 ### 2.Sign Up
-description: The user registers an account to the system.
 
-Actors: User
-
-Flow: 
-1. User enters website URL through web browser.
-2. The system returns the "Home" page.
-3. The User clicks the "Log In" button on the top right.
-4. The user clicks on "Create new account".
-5. The System displays the registration page, Then the user enters their information.
-6. The system signs the user up, and automatically logs them in.
-7. The system takes the user to their profile page.
-
-Pre-requisites: 
-
-None
-
-Post-requisites:
-
-User is registered into the database, and are taken to their profile page.
+<table>
+  <tr>
+    <td>#2</td>
+    <td>Sign Up</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user registers an account to the system.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>User enters website URL through web browser.</li>
+        <li>The system returns the "Home" page.</li>
+        <li>The User clicks the "Log In" button on the top right.</li>
+        <li>The user clicks on "Create new account".</li>
+        <li>
+          The System displays the registration page, Then the user enters their
+          information.
+        </li>
+        <li>The system signs the user up, and automatically logs them in.</li>
+        <li>The system takes the user to their profile page.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        None
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        User is registered into the database, and are taken to their profile page.
+    </td>
+  </tr>
+</table>
 
 ***
-
 ### 3.Log in
-description: The user logs in into the system.
-
-Actors: User
-
-Flow: 
-1. User enters website URL through web browser.
-2. The system returns the "Home" page.
-3. The User clicks the "Log In" button on the top right.
-4. The user enter their information, then press "Log in".
-5. The System displays the user's profile page.
-
-Pre-requisites: 
-
-User must have an account, which obtained by signing up to the website
-
-Post-requisites:
-
-User is logged in, and are taken to their profile page.
-
-***
-
-### 4.Create blog post
-description: The user create a blog post, which is displayed on their profile.
-
-Actors: User
-
-Flow: 
-1. The user clicks "Create new post" on their profile page.
-2. The system takes the user to the "blog post creation page".
-3. The User adds the post content, then clicks "Publish post" when done.
-4. The System takes the user to the "blog post page".
-
-Pre-requisites: 
-
-User must have an account, and log in into the website
-
-Post-requisites:
-
-Blog post is posted on user's profile, and can be viewed by other users.
-
-***
-
-### 5.Delete blog post
-description: The user deletes a blog post, which removes it from their profile.
-
-Actors: User
-
-Flow: 
-1. The user clicks on the post from their profile page.
-2. The system takes the user to the post page.
-3. The User clicks on the "delete post" button, which is only available to the post's user.
-4. The System deletes the post, then takes the user to their profile page.
-
-Pre-requisites: 
-
-User must have an account, and log in into the website, and have one or more posts previously created.
-
-Post-requisites:
-
-Blog post is deleted from user's profile, and can no longer be viewed by other users.
+<table>
+  <tr>
+    <td>#3</td>
+    <td>Log In</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user logs in into the system.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>User enters website URL through web browser.</li>
+        <li>The system returns the "Home" page.</li>
+        <li>
+            The User clicks the "Log In" button on the top right, Which takes the user to the login page
+        </li>
+        <li>
+          The user enter their information, then press "Log in".
+        </li>
+        <li>The System displays the user's profile page.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        User must have an account, which obtained by signing up to the website
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        User is logged in, and are taken to their profile page.
+    </td>
+  </tr>
+</table>
 
 ***
 
-### 6.edit blog post
-description: The user edits a blog post, which updates a post from the user's profile.
-
-Actors: User
-
-Flow: 
-1. The user clicks on the post from their profile page.
-2. The system takes the user to the post page.
-3. The User clicks on the "edit post" button, which is only available to the post's user.
-4. The System takes the user to the "Create post" page, but with the post content already filled.
-5. The users edits the content, then clicks on "Post blog" button.
-6. The system takes the user to the "blog post" page, which has been updated.
-
-Pre-requisites: 
-
-User must have an account, and log in into the website, and have one or more posts previously created.
-
-Post-requisites:
-
-Blog post content is updated.
+### 4.Create Blog
+<table>
+  <tr>
+    <td>#4</td>
+    <td>Create Blog</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user creates a blog, which is displayed on their profile page.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>the User Clicks on the "profile" That's on the head bar, The system takes the user to the prfile page</li>
+        <li>
+            The User clicks on "Create New Blog", then the system takes the user to the blog creation page
+        </li>
+        <li>
+          The user enter the blog information, then press "Create Blog".
+        </li>
+        <li>The System creates the blog,then takes the user to their prfile page.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        User must have an account, and log in into the website
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        Blog is displayed on user's profile page.
+    </td>
+  </tr>
+</table>
 
 ***
 
-### 7.Comment on blog post
-description: The user posts a comment on a blog post, which is viewable by all system users.
+### 5.Create blog post
+<table>
+  <tr>
+    <td>#5</td>
+    <td>Create Blog post</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user create a blog post, which is displayed on a User Blog.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>User Clicks on the "Profile" button on the header bar, Then the system takes the user to the profile page</li>
+        <li>The User clicks on a blog, then they're taken to that blog's page</li>
+        <li>
+            The User clicks "Create new blog post", then the system takes them to the "Post Creation" page
+        </li>
+        <li>
+          After the user fills the post form, They click on "Publish post"
+        </li>
+        <li>The System Uploads the post to that blog, then takes the user to the Post's page</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        User must have an account, and log in into the website, and have one or more Blogs previously created.
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        Blog post is published, and can be viewed on the blog's page.
+    </td>
+  </tr>
+</table>
 
-Actors: User
-
-Flow: 
-1. The user clicks on any post, which could be from other users or their own.
-2. The system takes the user to the post page.
-3. The User enters the text into the "Comment box", then clicks on the "Post comment" button.
-4. The system posts the comment, and refreshes the page.
-
-Pre-requisites: 
-
-User must have an account, and log in into the website.
-
-Post-requisites:
-
-comment is posted and displayed under the post, which can be seen by all system users. 
 ***
+
+### 6.Delete blog post
+
+<table>
+  <tr>
+    <td>#6</td>
+    <td>Delete Blog post</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user deletes a blog post, which removes it from their Blog.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>The user clicks on the Blog from their Profile page, Then the system takes them to the Blog's page</li>
+        <li>The user clicks on the post from their Blog page, Then the system takes them to the Post's page</li>
+        <li>The User clicks on the "delete post" button, which is only available to the post's user.</li>
+        <li>
+            The System deletes the post, then takes the user to their profile page.
+        </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        User must have an account, and log in into the website, and have one or more Blogs previously created, and one or more blog posts prevously created.
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        Blog post is deleted from user's Blog, and can no longer be viewed by other users.
+    </td>
+  </tr>
+</table>
+
+***
+
+### 7.edit blog post
+<table>
+  <tr>
+    <td>#7</td>
+    <td>Edit Blog post</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user edits a blog post, which updates a post from the user's profile.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>The user clicks on the Blog from their Profile page, Then the system takes them to the Blog's page</li>
+        <li>The user clicks on the post from their Blog page, Then the system takes them to the Post's page</li>
+        <li>The User clicks on the "edit post" button, which is only available to the post's user.</li>
+        <li>
+            The System takes the user to the "Create post" page, but with the post content already filled.
+        </li>
+        <li>
+            The users edits the content, then clicks on "Post blog" button.
+        </li>
+        <li>
+            The system takes the user to the "blog post" page, which has been updated.
+        </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        User must have an account, and log in into the website, and have one or more Blogs previously created, and one or more blog posts prevously created.
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        Blog post content is updated.
+    </td>
+  </tr>
+</table>
+
+***
+
+### 8.Comment on blog post
+
+<table>
+  <tr>
+    <td>#8</td>
+    <td>Comment on Blog post</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      The user posts a comment on a blog post, which is viewable by all system users.
+    </td>
+  </tr>
+  <tr>
+    <td>Actors</td>
+    <td>
+      User
+    </td>
+  </tr>
+  <tr>
+    <td>Flow</td>
+    <td>
+        <ol>
+        <li>The user clicks on any post, which could be from other users or their own.</li>
+        <li>The system takes the user to the post page.</li>
+        <li>TThe User enters the text into the "Comment box", then clicks on the "Post comment" butto</li>
+        <li>
+            The system posts the comment, and refreshes the page.
+        </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Pre-conditions</td>
+    <td>
+        User must have an account, and log in into the website.
+    </td>
+  </tr>
+  <tr>
+    <td>Post-condition</td>
+    <td>
+        comment is posted and displayed under the post, which can be seen by all system users. 
+    </td>
+  </tr>
+</table>
+
+***
+
 ## 4. System Context
 
 ![Screenshot (20)](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/6f179eca-4154-42d6-8f6a-46c0e368b41e)
