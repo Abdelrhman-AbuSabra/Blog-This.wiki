@@ -22,8 +22,8 @@ Actors: User
 
 Flow: 
 1. User enters website URL through web browser.
-2. The system returns a the "Home" page, which contains all blogs.
-3. By clicking on a blog, The user can views that blog's blog posts.
+2. The system returns the "Home" page, which contains all blogs.
+3. By clicking on a blog, The user can view that blog's blog posts.
 
 Pre-requisites: 
 
