@@ -1,4 +1,4 @@
-### How to view blog-this website's blogs:
+## 1. How to view blog-this website's blogs:
 
 Step 1 : Enter the website using the website’s URL through your 
 web browser.
@@ -20,7 +20,7 @@ Step 3 : Click on the available in order to view them and their posts.
 Step 4 : After clicking the wanted blog, you'll see the blog's posts.
 
 ***
-### How to sign up to Blog-this website:
+## 2. How to sign up to Blog-this website:
 
 Step 1 : Enter the website using the website’s URL through your 
 web browser.
@@ -60,7 +60,7 @@ Step 8 : You’ll be send to the profile page after you have successfully signin
 
 ***
 
-### How to login in Blog-this website:
+## 3. How to login in Blog-this website:
 
 Step 1 : Enter the website using the website’s URL through your
 web browser.
@@ -91,7 +91,7 @@ Step 5 : After you filled in the fields, press the Login button to finish loggin
 Step 6 : You’ll be send to the profile page after you have successfully logged in.
 
 ***
-### How to create a blog in Blog-this website:
+## 4. How to create a blog in Blog-this website:
 
 ![Screenshot 2024-05-20 212043](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/26507445-9fa8-406f-a3bf-2509a45bc629)
 
@@ -120,4 +120,88 @@ Step 6 : After you filled in the fields, press the Create blog button to finish 
 ![Screenshot 2024-05-20 213706](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/48007742-d501-497a-9ce5-62fbd86e5c56)
 
 Step 7 :  You’ll be send to the profile page after you have successfully created your blog.
+
+***
+
+## 5. How To Create Blog Post
+
+### 1. Click on "Profile" to Go to the Profile page
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Create%20blog%20post/Home%20page%202%401x.png)
+
+### 2. Click on "Create New Blog"
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Create%20blog%20post/Home%20page%202%401x.png)
+
+### 3. Fill Blog post info, including Post title, Post heading, Post content and optionally a Post Cover. Then click "Publish Post"
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Create%20blog%20post/Post%20creation%20page%20%202%401x%20(1).png)
+
+### 4. Your post Should Be on Your Blog Now!
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Create%20blog%20post/Profile%20page%202%401x.png)
+
+### Your done!
+
+***
+
+## 6. How to Delete Blog Post
+
+### 1. Chose a Blog From Your Profile that has the post you want to delete
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Delete%20Blog%20Post/Profile%20page%202%401x.png)
+
+### 2. Chose the Post From Your Blog That You want to delete 
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Delete%20Blog%20Post/Blog%20Page%202%401x.png)
+
+### 3. Click on the "delete Post" Button 
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Delete%20Blog%20Post/Post%20page%202%401x.png)
+
+### 4. Your Post is now deleted!
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Delete%20Blog%20Post/Blog%20Page%203%401x.png)
+
+### You're Done!
+
+***
+
+## 7. How To Edit a blog post
+
+### 1. Chose a Blog From Your Profile that has the post you want to edit
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Edit%20Blog%20Post/Profile%20page%202%401x.png)
+
+### 2. Chose the Post From Your Blog That You want to edit
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Edit%20Blog%20Post/Blog%20Page%202%401x.png)
+
+### 3. Click on the "Edit" Button 
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Edit%20Blog%20Post/Post%20page%202%401x.png)
+
+### 4. Update the Blog Information, Then click on "Publish Post"
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Edit%20Blog%20Post/Post%20creation%20page%20%202%401x.png)
+
+### 5. Your Post is Now updated!
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Edit%20Blog%20Post/Post%20page%203%401x.png)
+
+### Your Done!
+
+***
+
+## 8. How to Comment on a Blog post
+
+### 1. Write Your comment in the comment Box, Then click on "Add Comment"
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Post%20Comment/Post%20page%203%401x.png)
+
+### 2. Your Comment is now Added!
+
+![Profie page](https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/User%20Guide/Post%20Comment/Post%20page%401x.png)
+
+### Your done!
 
