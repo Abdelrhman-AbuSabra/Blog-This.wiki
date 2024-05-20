@@ -20,3 +20,5 @@
     * [Data Design](https://github.com/Abdelrhman-AbuSabra/Blog-This/wiki/SDD#4-data-design)
     * [User Interface Design](https://github.com/Abdelrhman-AbuSabra/Blog-This/wiki/SDD#5-user-interface-design)
     * [Dependencies](https://github.com/Abdelrhman-AbuSabra/Blog-This/wiki/SDD#6-dependencies)
+
+* [User Guide](https://github.com/Abdelrhman-AbuSabra/Blog-This/wiki/User-Guide)
