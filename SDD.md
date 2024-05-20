@@ -33,18 +33,25 @@ The system will be represented by the MVC architectural pattern, With model hold
 ***
 ### Sequence Diagram:
 
+## Create Account:
 ![Screenshot 2024-05-17 201836](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/c1fc8f6c-1e47-48af-900a-72ef716e13a8)
 
+## Login:
 ![Screenshot 2024-05-17 202023](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/2eb8eb43-ee09-433f-8299-8739fa2d6f3f)
 
+## Create Blog Post:
 ![Screenshot 2024-05-17 202119](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/27858d38-dfff-4687-b333-da8cb42eef44)
 
+## Delete Blog post:
 ![Screenshot 2024-05-17 202440](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/14d334e4-73ff-432a-b6b5-7bc5d9835a9f)
 
+## Edit Blog Post:
 ![Screenshot 2024-05-17 202609](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/1b7283a0-7996-4393-a78a-d289a7c09726)
 
+## Comment:
 ![Screenshot 2024-05-17 202717](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/b2cc56aa-9aa6-4c95-85c4-441e2b96515f)
 
+## Search Blog:
 ![Screenshot 2024-05-17 202943](https://github.com/Abdelrhman-AbuSabra/Blog-This/assets/163840816/932b3ccb-503a-40b3-b4a4-8b7a0ceeb860)
 
 
