@@ -138,7 +138,7 @@ The system will be represented by the MVC architectural pattern, With model hold
 ***
 
 ## Sign Up Page:
-<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Sign%20Up%401x.png" width="960" height="540" >
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Sign%20Up%401x%20(1).png" width="960" height="540" >
 
 ***
 
@@ -163,7 +163,7 @@ The system will be represented by the MVC architectural pattern, With model hold
 ***
 
 ## Post Creation Page:
-<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20creation%20page%20%401x.png" width="960" height="540" >
+<img src = "https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/UI%202/Post%20creation%20page%20%401x%20(1).png" width="960" height="540" >
 
 ***
 ### 6 Dependencies
