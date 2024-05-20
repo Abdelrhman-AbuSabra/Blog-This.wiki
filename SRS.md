@@ -9,7 +9,7 @@ The website has two types of actors:
 
 ## 3. Use Cases
 ### Use Case diagram:
-<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Use%20case%203.png">
+<img src="https://github.com/Abdelrhman-AbuSabra/Blog-This/blob/main/Images/Use%20case%204.png">
 
 ***
 
